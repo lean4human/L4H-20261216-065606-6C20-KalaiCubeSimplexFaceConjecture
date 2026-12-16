@@ -1,0 +1,46 @@
+import Mathlib.Data.Nat.Find
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Order.Hom.Basic
+import Mathlib.Basic.Real.Basic
+import Mathlib.Data.Finset.Powerset
+import Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs
+import Mathlib.LinearAlgebra.Dimension.Finrank
+
+abbrev Pt778 (d : ℕ) := Fin d → ℝ
+
+noncomputable def dim778 {d : ℕ} (S : Finset (Pt778 d)) : ℕ :=
+  Module.finrank ℝ (vectorSpan ℝ (S : Set (Pt778 d)))
+
+def supporting778 {d : ℕ} (S T : Finset (Pt778 d)) : Prop :=
+  T.Nonempty ∧ ∃ L : Pt778 d →ₗ[ℝ] ℝ, ∃ a : ℝ,
+    (∀ x ∈ S, L x ≤ a) ∧ ∀ x ∈ S, (x ∈ T ↔ L x = a)
+
+noncomputable def faces778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) :
+    Finset (Finset (Pt778 d)) := by
+  classical
+  exact S.powerset.filter fun T => supporting778 S T ∧ dim778 T = k
+
+noncomputable def f778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) : ℕ :=
+  (faces778 S k).card
+
+abbrev Lattice778 {d : ℕ} (S : Finset (Pt778 d)) :=
+  {T : Finset (Pt778 d) // T ⊆ S ∧ (T = ∅ ∨ supporting778 S T)}
+
+def same778 {d e : ℕ} (S : Finset (Pt778 d)) (T : Finset (Pt778 e)) : Prop :=
+  Nonempty (Lattice778 S ≃o Lattice778 T)
+
+noncomputable def cube778 (k : ℕ) : Finset (Pt778 k) := by
+  classical
+  exact (Finset.univ : Finset (Fin k → Bool)).image fun b i => if b i then 1 else 0
+
+def cubeSimplexBound778 (k D : ℕ) : Prop :=
+  ∀ d : ℕ, D ≤ d →
+    ∀ S : Finset (Pt778 d), S.Nonempty → dim778 S = d →
+      ∃ T ∈ faces778 S k, f778 T 0 = k + 1 ∨ same778 T (cube778 k)
+
+noncomputable def cubeSimplexThreshold778 (k : ℕ) : WithTop ℕ := by
+  classical
+  exact if h : ∃ D, cubeSimplexBound778 k D then (Nat.find h : ℕ) else ⊤
+
+def wishpool_target_prop : Prop :=
+  ∀ k : ℕ, 1 ≤ k → cubeSimplexThreshold778 k ≠ ⊤
