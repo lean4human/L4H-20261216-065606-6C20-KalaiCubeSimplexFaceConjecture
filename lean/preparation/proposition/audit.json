@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "clause": "positive",
+      "conclusion": "The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The quantifier ranges over positive face dimensions and keeps that dimension fixed throughout the threshold claim.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "clause": "threshold",
+      "conclusion": "The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The bound may vary with the chosen face dimension and is chosen before the universal ambient dimension and polytope.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "clause": "face",
+      "conclusion": "The supporting set picks out precisely a nonempty exposed face of the prescribed affine dimension. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The supporting set picks out precisely a nonempty exposed face of the prescribed affine dimension.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The supporting set picks out precisely a nonempty exposed face of the prescribed affine dimension.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The supporting set picks out precisely a nonempty exposed face of the prescribed affine dimension.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "clause": "choice",
+      "conclusion": "A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. For face dimension one, a polytope of positive dimension has an edge, which is both a simplex and a cube.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. A minimum vertex count recognizes a simplex, and isomorphism of face lattices recognizes the combinatorial cube.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ba4b917168b1cd5e62820c2d8d419abed36a643789c07e3db5287ba298fd1e96",
+  "repository": "lean4human/L4H-20261216-065606-6C20-KalaiCubeSimplexFaceConjecture",
+  "reviewer_operation": "site-review-N03MnfFBA1Z2pNbLisSzkPNXhAOImy-RgEXpRxh9izc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Garden quantifies over every positive common face dimension. The least threshold is finite exactly when one admissible ambient threshold exists. The modern simple-polytope theorem imposes a hypothesis absent from this target. The Lean target covers the assigned passage with its dimensional and combinatorial scope accounted for.",
+  "source_digest": "ab896122ab11b428e06e209acf0b4afb086eb72e1eac6b2552de8fbdacf25a1e",
+  "target_id": "proposition"
+}
